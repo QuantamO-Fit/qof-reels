@@ -9,5 +9,6 @@ The projects that build these live in `qof-studio`.
 | 2 | 100 steps after dinner (was dadi right?) | 53 s | Posted 7 Dec 2026, 12:41 PM IST: https://www.instagram.com/reel/Dgo2-ndNJDf/ |
 | 3 | Roti vs rice: which one makes you fat? | 49 s | Scheduled in Buffer for 8 Dec 2026, 7:00 PM IST |
 | 4 | Why day 2 after the gym hurts more | 53 s | Scheduled in Buffer for 9 Dec 2026, 7:00 PM IST |
+| 5 | 100 crunches a day and the belly is still there? (new lead, no Dadi) | 54 s | Scheduled in Buffer for 10 Dec 2026, 7:00 PM IST |
 
 Each folder holds the finished file and `caption.md` (caption, hashtags, voice script, sources).
