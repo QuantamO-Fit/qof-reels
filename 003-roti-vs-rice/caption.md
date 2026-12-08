@@ -1,6 +1,6 @@
 # Reel 3: Roti vs rice
 
-Scheduled in Buffer for 8 Dec 2026, 7:00 PM IST.
+Posted 8 Dec 2026, 7:02 PM IST, through Buffer: https://www.instagram.com/reel/DgsHdWuhNf3/
 Voice: Tara (ElevenLabs), one take, 699 characters. Built from `qof-studio/cartoon/films/roti.js`.
 
 ## Caption
