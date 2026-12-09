@@ -1,6 +1,6 @@
 # Reel 7: 10,000 steps a day. Who decided that?
 
-Scheduled in Buffer for Fri 11 Dec 2026, 7:00 PM IST (post id 6b18332b618abf9020baf483). Part of the Fact a day series under Ovi's standing go-ahead of 8 Dec 2026.
+Scheduled in Buffer for Fri 11 Dec 2026, 7:00 PM IST (post id 6b18332b618abf9020baf483). Part of the Fact a day series under the owner's standing go-ahead of 8 Dec 2026.
 Lead: Meera. Follow card at the end: yes.
 Voice: Tara (ElevenLabs), one take, 776 characters. Built from `qof-studio/cartoon/films/steps.js`.
 

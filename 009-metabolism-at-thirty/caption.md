@@ -1,6 +1,6 @@
 # Reel 9: Turned thirty and blaming your metabolism?
 
-Scheduled in Buffer for Sun 13 Dec 2026, 1:00 PM IST (post id 6b183171618abf9020b9f023). Part of the Fact a day series under Ovi's standing go-ahead of 8 Dec 2026.
+Scheduled in Buffer for Sun 13 Dec 2026, 1:00 PM IST (post id 6b183171618abf9020b9f023). Part of the Fact a day series under the owner's standing go-ahead of 8 Dec 2026.
 Lead: Kabir. Follow card at the end: yes.
 Voice: Tara (ElevenLabs), one take, 760 characters. Built from `qof-studio/cartoon/films/metab.js`.
 

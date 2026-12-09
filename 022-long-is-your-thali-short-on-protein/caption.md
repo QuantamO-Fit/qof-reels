@@ -1,6 +1,6 @@
 # Reel 22: Long reel: is your thali short on protein?
 
-Ready, not scheduled. Made on 9 Dec 2026 as part of the batch held for Ovi to review.
+Ready, not scheduled. Made on 9 Dec 2026 as part of the batch held for the owner to review.
 Lead: Kabir. Asks inside the reel: follow in the middle, share, save; the download ask is at the end ("Free to download on Android & iOS").
 Voice: Bunty (ElevenLabs), one take, 1670 characters. Length 113 s. Built from `qof-studio/cartoon/films/protein.js`.
 

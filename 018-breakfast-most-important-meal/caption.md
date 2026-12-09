@@ -1,6 +1,6 @@
 # Reel 18: "Breakfast is the most important meal of the day": where that line came from
 
-Ready, not scheduled. Made on 9 Dec 2026 as part of the batch held for Ovi to review.
+Ready, not scheduled. Made on 9 Dec 2026 as part of the batch held for the owner to review.
 Lead: Meera. Asks inside the reel: follow in the middle; the download ask is at the end ("Free to download on Android & iOS").
 Voice: Ananya K (ElevenLabs), one take, 792 characters. Length 58 s. Built from `qof-studio/cartoon/films/breakfast.js`.
 

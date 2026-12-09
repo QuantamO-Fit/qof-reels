@@ -1,6 +1,6 @@
 # Reel 5: 100 crunches a day and the belly is still there?
 
-Scheduled in Buffer for 10 Dec 2026, 7:00 PM IST. Approved by Ovi on 7 Dec 2026.
+Scheduled in Buffer for 10 Dec 2026, 7:00 PM IST. Approved by the owner on 7 Dec 2026.
 First reel with the new lead (young, no facial hair, glasses, spiky hair) and without Dadi.
 Voice: Tara (ElevenLabs), one take, 761 characters. Built from `qof-studio/cartoon/films/belly.js`.
 

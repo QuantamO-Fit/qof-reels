@@ -1,6 +1,6 @@
 # Reel 8: Slept five hours and now you want a samosa?
 
-Scheduled in Buffer for Sat 12 Dec 2026, 1:00 PM IST (post id 6b1833c59fe756322c6c3e27). Part of the Fact a day series under Ovi's standing go-ahead of 8 Dec 2026.
+Scheduled in Buffer for Sat 12 Dec 2026, 1:00 PM IST (post id 6b1833c59fe756322c6c3e27). Part of the Fact a day series under the owner's standing go-ahead of 8 Dec 2026.
 Lead: Riya. Follow card at the end: no.
 Voice: Tara (ElevenLabs), one take, 769 characters. Built from `qof-studio/cartoon/films/sleep.js`.
 

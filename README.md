@@ -16,17 +16,17 @@ The projects that build these live in `qof-studio`.
 | 9 | Turned thirty and blaming your metabolism? (Kabir) | 57 s | Scheduled in Buffer for Sun 13 Dec 2026, 1:00 PM IST |
 | 10 | Scared that lifting weights will make you bulky? (Riya, with Kabir in one scene) | 50 s | Scheduled in Buffer for Mon 14 Dec 2026, 1:00 PM IST |
 | 11 | The lift is taking forever, and the stairs are right there (Meera) | 51 s | Scheduled in Buffer for Mon 14 Dec 2026, 7:00 PM IST |
-| 12 | "8 glasses of water a day": who made that rule? (Riya; voice Tara) | 53 s | Ready, not scheduled: held for Ovi to review (made 9 Dec 2026) |
-| 13 | Soaked T-shirt after the gym: is that fat melting? (Kabir (gym wear); voice Bunty) | 55 s | Ready, not scheduled: held for Ovi to review (made 9 Dec 2026) |
-| 14 | No time for the gym? Three short bursts a day (Meera; voice Ananya K) | 48 s | Ready, not scheduled: held for Ovi to review (made 9 Dec 2026) |
-| 15 | Two friends, no gym, one stays lean: meet NEAT (Kabir; voice Bunty) | 57 s | Ready, not scheduled: held for Ovi to review (made 9 Dec 2026) |
-| 16 | Finish lunch in five minutes? The "I am full" message is still loading (Riya, with Kabir as the fast eater; voice Tara) | 55 s | Ready, not scheduled: held for Ovi to review (made 9 Dec 2026) |
-| 17 | Two months of gym and the scale has not moved? (Meera; voice Ananya K) | 51 s | Ready, not scheduled: held for Ovi to review (made 9 Dec 2026) |
-| 18 | "Breakfast is the most important meal of the day": where that line came from (Meera; voice Ananya K) | 58 s | Ready, not scheduled: held for Ovi to review (made 9 Dec 2026) |
-| 19 | Warm water, lemon and honey: does it melt belly fat? (Kabir; voice Bunty) | 56 s | Ready, not scheduled: held for Ovi to review (made 9 Dec 2026) |
-| 20 | Bought a standing desk to burn calories? Sit down for this (Riya; voice Tara) | 52 s | Ready, not scheduled: held for Ovi to review (made 9 Dec 2026) |
-| 21 | Long reel: what one cold drink does (Riya, with Kabir as the drinker; voice Tara) | 120 s | Ready, not scheduled: held for Ovi to review (made 9 Dec 2026) |
-| 22 | Long reel: is your thali short on protein? (Kabir; voice Bunty) | 113 s | Ready, not scheduled: held for Ovi to review (made 9 Dec 2026) |
+| 12 | "8 glasses of water a day": who made that rule? (Riya; voice Tara) | 53 s | Ready, not scheduled: held for the owner to review (made 9 Dec 2026) |
+| 13 | Soaked T-shirt after the gym: is that fat melting? (Kabir (gym wear); voice Bunty) | 55 s | Ready, not scheduled: held for the owner to review (made 9 Dec 2026) |
+| 14 | No time for the gym? Three short bursts a day (Meera; voice Ananya K) | 48 s | Ready, not scheduled: held for the owner to review (made 9 Dec 2026) |
+| 15 | Two friends, no gym, one stays lean: meet NEAT (Kabir; voice Bunty) | 57 s | Ready, not scheduled: held for the owner to review (made 9 Dec 2026) |
+| 16 | Finish lunch in five minutes? The "I am full" message is still loading (Riya, with Kabir as the fast eater; voice Tara) | 55 s | Ready, not scheduled: held for the owner to review (made 9 Dec 2026) |
+| 17 | Two months of gym and the scale has not moved? (Meera; voice Ananya K) | 51 s | Ready, not scheduled: held for the owner to review (made 9 Dec 2026) |
+| 18 | "Breakfast is the most important meal of the day": where that line came from (Meera; voice Ananya K) | 58 s | Ready, not scheduled: held for the owner to review (made 9 Dec 2026) |
+| 19 | Warm water, lemon and honey: does it melt belly fat? (Kabir; voice Bunty) | 56 s | Ready, not scheduled: held for the owner to review (made 9 Dec 2026) |
+| 20 | Bought a standing desk to burn calories? Sit down for this (Riya; voice Tara) | 52 s | Ready, not scheduled: held for the owner to review (made 9 Dec 2026) |
+| 21 | Long reel: what one cold drink does (Riya, with Kabir as the drinker; voice Tara) | 120 s | Ready, not scheduled: held for the owner to review (made 9 Dec 2026) |
+| 22 | Long reel: is your thali short on protein? (Kabir; voice Bunty) | 113 s | Ready, not scheduled: held for the owner to review (made 9 Dec 2026) |
 | | Chai: what 4 cups a day really do (older long reel) | 134 s | Scheduled in Buffer for Sat 12 Dec 2026, 5:00 PM IST |
 | | Sunday biryani, Monday +2 kg (older long reel) | 138 s | Scheduled in Buffer for Sun 13 Dec 2026, 7:00 PM IST |
 

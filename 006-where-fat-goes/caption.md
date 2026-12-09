@@ -1,6 +1,6 @@
 # Reel 6: You lost five kilos. Where did the fat go?
 
-Scheduled in Buffer for Fri 11 Dec 2026, 1:00 PM IST (post id 6b182f430830b30abafeee5a). Part of the Fact a day series under Ovi's standing go-ahead of 8 Dec 2026.
+Scheduled in Buffer for Fri 11 Dec 2026, 1:00 PM IST (post id 6b182f430830b30abafeee5a). Part of the Fact a day series under the owner's standing go-ahead of 8 Dec 2026.
 Lead: Kabir. Follow card at the end: no.
 Voice: Tara (ElevenLabs), one take, 705 characters. Built from `qof-studio/cartoon/films/fat.js`.
 

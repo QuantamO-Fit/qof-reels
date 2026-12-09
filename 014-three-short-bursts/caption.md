@@ -1,6 +1,6 @@
 # Reel 14: No time for the gym? Three short bursts a day
 
-Ready, not scheduled. Made on 9 Dec 2026 as part of the batch held for Ovi to review.
+Ready, not scheduled. Made on 9 Dec 2026 as part of the batch held for the owner to review.
 Lead: Meera. Asks inside the reel: save; the download ask is at the end ("Free to download on Android & iOS").
 Voice: Ananya K (ElevenLabs), one take, 741 characters. Length 48 s. Built from `qof-studio/cartoon/films/bursts.js`.
 

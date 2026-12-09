@@ -1,6 +1,6 @@
 # Reel 20: Bought a standing desk to burn calories? Sit down for this
 
-Ready, not scheduled. Made on 9 Dec 2026 as part of the batch held for Ovi to review.
+Ready, not scheduled. Made on 9 Dec 2026 as part of the batch held for the owner to review.
 Lead: Riya. Asks inside the reel: follow in the middle; the download ask is at the end ("Free to download on Android & iOS").
 Voice: Tara (ElevenLabs), one take, 765 characters. Length 52 s. Built from `qof-studio/cartoon/films/desk.js`.
 

@@ -1,6 +1,6 @@
 # Reel 13: Soaked T-shirt after the gym: is that fat melting?
 
-Ready, not scheduled. Made on 9 Dec 2026 as part of the batch held for Ovi to review.
+Ready, not scheduled. Made on 9 Dec 2026 as part of the batch held for the owner to review.
 Lead: Kabir (gym wear). Asks inside the reel: follow in the middle; the download ask is at the end ("Free to download on Android & iOS").
 Voice: Bunty (ElevenLabs), one take, 770 characters. Length 55 s. Built from `qof-studio/cartoon/films/sweat.js`.
 

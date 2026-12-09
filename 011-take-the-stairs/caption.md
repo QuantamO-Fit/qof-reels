@@ -1,6 +1,6 @@
 # Reel 11: The lift is taking forever, and the stairs are right there
 
-Scheduled in Buffer for Mon 14 Dec 2026, 7:00 PM IST (post id 6b1832b7190431ca563782a5). Part of the Fact a day series under Ovi's standing go-ahead of 8 Dec 2026.
+Scheduled in Buffer for Mon 14 Dec 2026, 7:00 PM IST (post id 6b1832b7190431ca563782a5). Part of the Fact a day series under the owner's standing go-ahead of 8 Dec 2026.
 Lead: Meera. Follow card at the end: yes.
 Voice: Tara (ElevenLabs), one take, 778 characters. Built from `qof-studio/cartoon/films/stairs.js`.
 

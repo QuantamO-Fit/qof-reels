@@ -1,6 +1,6 @@
 # Reel 12: "8 glasses of water a day": who made that rule?
 
-Ready, not scheduled. Made on 9 Dec 2026 as part of the batch held for Ovi to review.
+Ready, not scheduled. Made on 9 Dec 2026 as part of the batch held for the owner to review.
 Lead: Riya. Asks inside the reel: follow at the end; the download ask is at the end ("Free to download on Android & iOS").
 Voice: Tara (ElevenLabs), one take, 762 characters. Length 53 s. Built from `qof-studio/cartoon/films/water.js`.
 

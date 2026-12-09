@@ -1,6 +1,6 @@
 # Reel 16: Finish lunch in five minutes? The "I am full" message is still loading
 
-Ready, not scheduled. Made on 9 Dec 2026 as part of the batch held for Ovi to review.
+Ready, not scheduled. Made on 9 Dec 2026 as part of the batch held for the owner to review.
 Lead: Riya, with Kabir as the fast eater. Asks inside the reel: share; the download ask is at the end ("Free to download on Android & iOS").
 Voice: Tara (ElevenLabs), one take, 778 characters. Length 55 s. Built from `qof-studio/cartoon/films/slow.js`.
 
