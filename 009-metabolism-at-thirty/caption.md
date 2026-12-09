@@ -4,6 +4,8 @@ Scheduled in Buffer for Sun 13 Dec 2026, 1:00 PM IST (post id 6b183171618abf9020
 Lead: Kabir. Follow card at the end: yes.
 Voice: Tara (ElevenLabs), one take, 760 characters. Built from `qof-studio/cartoon/films/metab.js`.
 
+Updated 9 Dec 2026: re-rendered so that Kabir acts without mouthing the words (the narrator is Tara); the scheduled post now carries this file. Same script, same take, same caption.
+
 ## Caption
 
 Turned 30 and blaming your metabolism for the belly? It has an alibi 👇
